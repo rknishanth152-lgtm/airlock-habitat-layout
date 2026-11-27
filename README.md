@@ -3,7 +3,17 @@
 </p>
 
 <p align="center">
-  <a href="https://rknishanth152-lgtm.github.io/airlock-habitat-layout/"><b>Open the live demo</b></a>
+  <a href="https://rknishanth152-lgtm.github.io/airlock-habitat-layout/"><img alt="Open the live demo" src="https://img.shields.io/badge/Live_demo-Open_Airlock-46a758?style=for-the-badge"></a>
+  &nbsp;
+  <a href="https://github.com/rknishanth152-lgtm/airlock-habitat-layout/blob/main/docs/Airlock_Algorize_SW4.pdf"><img alt="View the pitch deck PDF" src="https://img.shields.io/badge/Pitch_deck-View_PDF-d9b45a?style=for-the-badge"></a>
+  &nbsp;
+  <a href="https://github.com/rknishanth152-lgtm/airlock-habitat-layout/raw/main/docs/Airlock_Algorize_SW4.pptx"><img alt="Download the pitch deck PPTX" src="https://img.shields.io/badge/Pitch_deck-Download_PPTX-2456c7?style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  <a href="https://rknishanth152-lgtm.github.io/airlock-habitat-layout/"><b>Live demo</b></a>
+  &nbsp;·&nbsp;
+  <a href="#pitch-deck"><b>Pitch deck</b></a>
   &nbsp;·&nbsp;
   <a href="#run-it-locally">Run it locally</a>
   &nbsp;·&nbsp;
@@ -32,6 +42,15 @@ You set the crew, the mission length and the hull, then drag modules onto the de
 <p align="center">
   <img src="docs/editor.jpg" alt="The Airlock editor: mission brief, cargo manifest, deck plan, score and issues" width="100%">
 </p>
+
+## Pitch deck
+
+The Round 1 deck for StarForge 2026 covers the problem, the features mapped to the brief, the process flow, the full system design including the planned backend, the rule sources, the technology choices and the 24-hour build plan.
+
+| Format | Link |
+|---|---|
+| PDF (opens in the browser) | [**View Airlock_Algorize_SW4.pdf**](https://github.com/rknishanth152-lgtm/airlock-habitat-layout/blob/main/docs/Airlock_Algorize_SW4.pdf) |
+| PowerPoint (download) | [**Download Airlock_Algorize_SW4.pptx**](https://github.com/rknishanth152-lgtm/airlock-habitat-layout/raw/main/docs/Airlock_Algorize_SW4.pptx) |
 
 ## The problem in three numbers
 
@@ -192,8 +211,6 @@ Built with React 19, TypeScript, Vite, Zustand, GSAP 3.13 and Motion. Fonts: Arc
 
 Built for **StarForge 2026** at BMSIT&M, Software track, problem statement **SW-4: Habitat Layout Creator**.
 
-| | |
-|---|---|
-| Raghu Kavitha Nishanth R K | Team lead, rules engine and simulation |
-| Sukhee Sakthivel | Interface and user experience |
-| Athithya S | Data, testing and deployment |
+- Raghu Kavitha Nishanth R K
+- Sukhee Sakthivel
+- Athithya S
